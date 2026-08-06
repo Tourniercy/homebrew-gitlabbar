@@ -1,6 +1,6 @@
 cask "gitlabradar" do
-  version "0.2.2"
-  sha256 "29da9022998d22831d1ae9b8bd0eaf4ad67795dbd9748157c44bae16ff9ce4b9"
+  version "0.2.3"
+  sha256 "3b1cf7a0564d8444adbd55b5aa8a2b39985bd7b99d9b49fef7b0ec0e351508cf"
 
   url "https://github.com/Tourniercy/GitLabRadar/releases/download/v#{version}/GitLabRadar-darwin-arm64-#{version}.zip",
       verified: "github.com/Tourniercy/GitLabRadar/"
