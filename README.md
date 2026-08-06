@@ -37,3 +37,9 @@ brew uninstall --cask gitlabbar
 
 The cask version here is bumped automatically by the GitLabBar release workflow
 whenever a new `v*` tag is published.
+
+## Acknowledgements
+
+GitLabBar is inspired by the original
+[GitLabBar](https://github.com/yoanbernabeu/GitLabBar) by
+[Yoan Bernabeu](https://github.com/yoanbernabeu).
