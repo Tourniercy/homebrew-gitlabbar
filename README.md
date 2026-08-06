@@ -7,8 +7,14 @@ menu bar app for GitLab merge requests, pipelines, and releases.
 
 ```bash
 brew tap tourniercy/gitlabbar
+brew trust tourniercy/gitlabbar   # one-time: this tap runs a small post-install script
 brew install --cask gitlabbar
 ```
+
+The `brew trust` step is required once because the cask clears the macOS
+quarantine flag after install (a small `postflight` script), which Homebrew
+treats as "untrusted" until you approve it. After that, installs and upgrades
+run without any prompt.
 
 ## Update
 
